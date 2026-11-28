@@ -23,4 +23,5 @@ Personal Whoop-style health dashboard. Single user. PWA served by one Node proce
 ## Definition of done per task
 - `node --check` passes on every JS file touched.
 - `npm run build` exits 0 (UI tasks only).
+- Check: bash ops/verify.sh (imprime PASS o FAIL).
 - Summary under 150 words.
